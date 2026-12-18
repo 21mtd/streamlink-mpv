@@ -4,8 +4,9 @@
 ## Introduction
 Why use this?
 - No ads.
-- To skip using web browser. Twitch/Kick native website is laggy, cluttered and resource-hungry.
-- Streamlink pulls no ads streams through streamlink-ttvlol to media player.
+- Avoid web browser. Twitch/Kick native website is laggy, cluttered and resource-hungry.
+- Much smoother experience.
+- Streamlink pulls adfree streams through streamlink-ttvlol proxies to media player.
 
 ## ⚠️ Note: Using this will make your Twitch Recap stats inaccurate, if you care about it.
 
