@@ -1,4 +1,4 @@
-# Installation guide to watch Twitch streams with no ads by using Streamlink, MPV and streamlink-ttvlol.
+# Streamlink, MPV and streamlink-ttvlol installation guide to watch Twitch streams with no ads.
 # Guide is for Windows users, but Linux and Mac are also supported.
 
 ## Introduction
@@ -8,7 +8,7 @@ Why use this?
 - Streamlink pulls the streams directly to player, through streamlink-ttvlol proxy from a country that Twitch don't serve ads.
 
 
-## 1. Installation:
+## 1. Requirements:
 - Streamlink
  
   https://streamlink.github.io/install.html
