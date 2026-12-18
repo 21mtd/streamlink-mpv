@@ -7,7 +7,7 @@ Why use this?
 - To skip using web browser. Twitch native website is laggy, cluttered and resource-hungry.
 - Streamlink pulls the streams directly to player, through streamlink-ttvlol proxy from a country that Twitch don't serve ads.
 
-## Note: Using this will make your Twitch wrap stats inaccurate, if you care about it.
+## ⚠️ Note: Using this will make your Twitch wrap stats inaccurate, if you care about it.
 
 ## 1. Requirements:
 - Streamlink
