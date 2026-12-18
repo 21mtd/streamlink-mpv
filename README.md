@@ -62,6 +62,7 @@ twitch-proxy-playlist-fallback
 
 
 ===> Save the config file.
+
 ===> Make sure its name is `config`, NOT config.txt
 
 
