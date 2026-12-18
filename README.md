@@ -93,7 +93,7 @@ twitch-proxy-playlist-fallback
 <img width="1110" height="614" alt="{AADE684A-DC8E-439E-BBC2-259F0DA907F1}" src="https://github.com/user-attachments/assets/f390d27c-bed6-4875-97f0-8b3c247eb8bf" />
 
 
-* For Chatterino users, `Settings -> External tools -> Streamlink`
+* For [Chatterino](https://github.com/chatterino/chatterino2) users, `Settings -> External tools -> Streamlink`
   
 <img width="738" height="236" alt="{B01868A8-1C2B-4D41-BCCC-5B2CBA6910BE}" src="https://github.com/user-attachments/assets/59c02e84-ba3f-4c56-b06e-219b5f91de78" />
 
