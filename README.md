@@ -1,10 +1,10 @@
-# Streamlink, MPV and streamlink-ttvlol installation guide to watch Twitch streams with no ads.
+# Streamlink, MPV and streamlink-ttvlol installation guide to watch Twitch/Kick streams with no ads.
 # Guide is for Windows users, but Linux and Mac are also supported.
 
 ## Introduction
 Why use this?
 - No ads.
-- To skip using web browser. Twitch native website is laggy, cluttered and resource-hungry.
+- To skip using web browser. Twitch/Kick native website is laggy, cluttered and resource-hungry.
 - Streamlink pulls no ads streams through streamlink-ttvlol to media player.
 
 ## ⚠️ Note: Using this will make your Twitch Recap stats inaccurate, if you care about it.
