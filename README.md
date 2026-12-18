@@ -69,8 +69,10 @@ twitch-proxy-playlist-fallback
 ## 3. Streaming:
 - Open cmd, type `streamlink twitch.tv/forsen`
 
+
 * For Chatterino users, `Settings -> External tools -> Streamlink`
-- Choose a channel tab -> ⋮ button -> Open with streamlink
+  
+  Choose a channel tab -> ⋮ button -> Open with streamlink
 
 
 
