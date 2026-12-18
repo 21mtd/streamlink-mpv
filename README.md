@@ -57,7 +57,7 @@ twitch-proxy-playlist=https://as.luminous.dev,https://eu2.luminous.dev,https://e
 twitch-proxy-playlist-fallback
 ```
 
-- If you want to `exclude` streamers who you're subscripted to and not use proxies for them, you must set `twitch-api-header=Authorization=OAuth` to tell Streamlink who you are and who are you subbed to.
+- If you want to `exclude` streamers who you're subscribed to and not use proxies for them, you must set `twitch-api-header=Authorization=OAuth` to tell Streamlink who you are and who are you subbed to.
 
 ```
 twitch-api-header=Authorization=OAuth <your token here>
